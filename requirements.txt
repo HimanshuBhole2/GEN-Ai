@@ -2,6 +2,10 @@
 langchain
 langchain-core
 pydantic
+langchain_experimental
+
+# Document Loaders
+langchain_community
 
 # OpenAI Integration
 langchain-openai
